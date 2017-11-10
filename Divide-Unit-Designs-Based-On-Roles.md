@@ -1,18 +1,18 @@
 # Current Roles:
 
-##Harvester
+## Harvester
 
-##Upgrader
+## Upgrader
 
 ## Builder
 
 
 # Projected Roles:
 
-##Defender
+## Defender
 
-##Repair
+## Repair
 
-##Logistics
+## Logistics
 
-##Attacker
+## Attacker
